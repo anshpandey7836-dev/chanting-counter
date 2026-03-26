@@ -1,0 +1,17 @@
+.head{
+    text-align: center;
+    background-color: black;
+    color: rgb(228, 26, 26);
+    padding: 20px;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.light img{
+    width: 200px;
+    height: 200px;
+   
+}

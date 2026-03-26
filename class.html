@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>light off and on system including</title>
+</head><link rel="stylesheet" href="class.css">
+<body>
+    <header class="head"><h1>click to turn off</h1></header>
+
+    <div class="container">
+        <img src="on.jpeg" alt="light" id="light">
+        <button class="click" onclick="clickhere()">click here</button></div>
+</body>
+</html>
+<script>
+   function clickhere(){
+ let cl= document.getElementById("light").getAttribute("src");
+
+ if(cl == "off.jpeg"){
+    document.getElementById("light").setAttribute("src","on.jpeg")
+   }
+   else{
+    document.getElementById("light").setAttribute("src","off.jpeg");
+   }
+}
+</script>
